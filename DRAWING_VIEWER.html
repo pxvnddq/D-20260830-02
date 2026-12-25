@@ -1,0 +1,41 @@
+DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>My Sketchbook</title>
+
+  <script src="https://openseadragon.github.io/openseadragon/openseadragon.min.js"></script>
+
+  <style>
+    html, body {
+      margin: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+    }
+
+    #viewer {
+      width: 100%;
+      height: 100%;
+      background: #222;
+    }
+  </style>
+</head>
+
+<body>
+  <div id="viewer"></div>
+
+  <script>
+    OpenSeadragon({
+      id: "viewer",
+      showNavigator: true,
+      maxZoomLevel: 20,
+      tileSources: {
+        type: "image",
+        url: "sketchbook_final3.jpg"
+      }
+    });
+  </script>
+</body>
+</html>
+
