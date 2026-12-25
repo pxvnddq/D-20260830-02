@@ -30,9 +30,21 @@ DOCTYPE html>
       id: "viewer",
       showNavigator: true,
       maxZoomLevel: 20,
-      tileSources: "sketchbook_tiles.dzi"
-      }
-    });
+      tileSources: {
+  Image: {
+    xmlns: "http://schemas.microsoft.com/deepzoom/2008",
+    Url: "sketchbook_tiles_files/",
+    Format: "jpg",
+    Overlap: "1",
+    TileSize: "254",
+    Size: {
+      Width: "10000",
+      Height: "9898"
+    }
+  }
+}
+
+});
   </script>
 </body>
 </html>
